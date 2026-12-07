@@ -2,7 +2,7 @@ import ProjectCard from "../components/ProjectCard";
 function Projects(){
   return (
     <main>
-      <h1>Proejects</h1>
+      <h1>Projects</h1>
 
       <ProjectCard
       title="GlowBook – Salon Appointment Booking System"

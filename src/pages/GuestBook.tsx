@@ -11,7 +11,7 @@ function GuestBook(){
 
   return (
     <main>
-      <h1>GuesBook</h1>
+      <h1>GuestBook</h1>
       <p>Hello!, Thanks for dropping by!. Say hi before you go. </p>
 
       <div className="card">
